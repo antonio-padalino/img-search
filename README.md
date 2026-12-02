@@ -1,6 +1,8 @@
 
 # Image Search Engine
 
+> 📦 **Archived.** Project for the Machine Learning course (MSc in Data Science, University of Trento, 2022). Kept for reference; not maintained.
+
 An image search engine trained on 10 random animal classes from ImageNet, developed for a university project.
 
 The following project had been proposed as a competition, for a Machine Learning introductory course at University of Trento (MSc in Data Science). 
